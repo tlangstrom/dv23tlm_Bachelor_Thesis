@@ -1,0 +1,414 @@
+{
+  "experiment_1_first_attempt": {
+    "edge_31x31": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 292
+    },
+    "edge_32x32": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 276
+    },
+    "edge_33x33": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 14
+    },
+    "edge_34x34": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 28
+    },
+    "edge_35x35": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 42
+    },
+    "edge_36x36": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 242
+    },
+    "edge_37x37": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 291
+    },
+    "edge_38x38": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 174
+    },
+    "edge_39x39": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 298
+    },
+    "edge_40x40": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 241
+    },
+    "edge_41x41": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 240
+    },
+    "edge_42x42": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 247
+    },
+    "edge_43x43": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 285
+    },
+    "edge_44x44": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 291
+    },
+    "edge_45x45": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 77
+    },
+    "edge_46x46": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 288
+    },
+    "edge_47x47": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 203
+    },
+    "edge_48x48": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 196
+    },
+    "edge_49x49": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 295
+    },
+    "edge_50x50": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 268
+    },
+    "edge_60x60": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 226
+    },
+    "edge_70x70": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 245
+    },
+    "edge_80x80": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 257
+    },
+    "edge_90x90": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 222
+    },
+    "edge_100x100": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 243
+    },
+    "edge_200x200": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 78
+    },
+    "edge_300x300": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 82
+    },
+    "edge_400x400": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 84
+    },
+    "edge_500x500": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 90
+    },
+    "edge_600x600": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 84
+    },
+    "edge_700x700": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 78
+    },
+    "edge_800x800": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 84
+    },
+    "edge_900x900": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 70
+    },
+    "edge_1000x1000": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 87
+    }
+  },
+  "experiment_2_astar_feedback": {
+    "edge_31x31": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_32x32": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_33x33": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 209
+    },
+    "edge_34x34": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 32
+    },
+    "edge_35x35": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 58
+    },
+    "edge_36x36": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_37x37": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_38x38": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 276
+    },
+    "edge_39x39": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_40x40": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 299
+    },
+    "edge_41x41": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 292
+    },
+    "edge_42x42": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_43x43": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_44x44": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_45x45": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 94
+    },
+    "edge_46x46": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_47x47": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 297
+    },
+    "edge_48x48": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 295
+    },
+    "edge_49x49": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_50x50": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 300
+    },
+    "edge_60x60": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 298
+    },
+    "edge_70x70": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 277
+    },
+    "edge_80x80": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 299
+    },
+    "edge_90x90": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 281
+    },
+    "edge_100x100": {
+      "total": 300,
+      "structural_valid": 300,
+      "start_goal_valid": 300,
+      "playable": 292
+    },
+    "edge_200x200": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 84
+    },
+    "edge_300x300": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 98
+    },
+    "edge_400x400": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 100
+    },
+    "edge_500x500": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 100
+    },
+    "edge_600x600": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 91
+    },
+    "edge_700x700": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 100
+    },
+    "edge_800x800": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 100
+    },
+    "edge_900x900": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 76
+    },
+    "edge_1000x1000": {
+      "total": 100,
+      "structural_valid": 100,
+      "start_goal_valid": 100,
+      "playable": 99
+    }
+  }
+}
